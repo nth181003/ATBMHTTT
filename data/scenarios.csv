@@ -1,0 +1,4 @@
+name,annual_probability,mean_impact,impact_sigma,effectiveness,intervention_cost,annual_discount,delay_months,horizon_months
+Low risk,0.005,100000.0,0.8,0.7,15000.0,0.08,12,24
+Medium risk,0.03,100000.0,0.8,0.7,15000.0,0.08,12,24
+High risk,0.25,100000.0,0.8,0.7,15000.0,0.08,12,24

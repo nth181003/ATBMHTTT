@@ -1,0 +1,8 @@
+Paper concept,Demo implementation,Status
+Economic decision under risk,Compare NOW and DELAY discounted costs,Illustrative extension not direct replication
+Simulation can give knowledge from assumptions,Synthetic Bernoulli + lognormal Monte Carlo,Illustrative extension
+Bookkeeping,Aggregate incident losses and deployment cost across 24 months,Conceptual application
+Abstraction,Compress infrastructure into risk probability severity and control effectiveness,Conceptual application
+Simulation failure due to distribution assumptions,Sensitivity analysis and disclosed lognormal assumption,Conceptual application
+11 guiding question groups,README documents assumptions validity repeatability and limitations,Partial assessment
+Original paper numeric dataset and scores,Not provided in selected theoretical paper,Not applicable - no numeric reproduction claim

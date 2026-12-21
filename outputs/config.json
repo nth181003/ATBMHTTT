@@ -1,0 +1,57 @@
+{
+  "kind": "illustrative extension inspired by tyaf003; NOT paper replication",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "n_train": 3000,
+  "n_eval": 5000,
+  "comparison": "baseline DELAY vs MC exponential vs MC hyperbolic with subjective impatience",
+  "subjective_annual_discount_hyperbolic": 0.6,
+  "evaluation": "analytical expected total cost with exponential discount and independent MC testing",
+  "assumptions": "independent monthly Bernoulli attack; iid lognormal severity; constant protection effectiveness",
+  "scenarios": [
+    {
+      "name": "Low risk",
+      "annual_probability": 0.005,
+      "mean_impact": 100000.0,
+      "impact_sigma": 0.8,
+      "effectiveness": 0.7,
+      "intervention_cost": 15000.0,
+      "annual_discount": 0.08,
+      "delay_months": 12,
+      "horizon_months": 24
+    },
+    {
+      "name": "Medium risk",
+      "annual_probability": 0.03,
+      "mean_impact": 100000.0,
+      "impact_sigma": 0.8,
+      "effectiveness": 0.7,
+      "intervention_cost": 15000.0,
+      "annual_discount": 0.08,
+      "delay_months": 12,
+      "horizon_months": 24
+    },
+    {
+      "name": "High risk",
+      "annual_probability": 0.25,
+      "mean_impact": 100000.0,
+      "impact_sigma": 0.8,
+      "effectiveness": 0.7,
+      "intervention_cost": 15000.0,
+      "annual_discount": 0.08,
+      "delay_months": 12,
+      "horizon_months": 24
+    }
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "hardware": {
+    "system": "Linux-6.18.55-x86_64-with-glibc2.41",
+    "processor": ""
+  }
+}

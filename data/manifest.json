@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic scenarios generated for this classroom project",
+  "external_dataset_required": false,
+  "source": "src/model.py:scenarios()",
+  "license": "author-created synthetic parameters; no personal data",
+  "generated_utc": "2026-10-19T01:55:13.669719+00:00",
+  "file": "data/scenarios.csv",
+  "rows": 3,
+  "sha256": "af557bbc68fcc7b57a287e6bfbfae58c573bd376d9b8e28acfef432d6964a016",
+  "deduplication": "scenario name must be unique",
+  "train_test_leakage": "separate RNG seeds for policy selection and evaluation; no supervised dataset"
+}
